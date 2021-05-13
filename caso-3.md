@@ -9,4 +9,4 @@
 | REQUERIMIENTOS BASE | Rf-04 Rf-05 |
 | PRE-CONDICIONES | Haber realizado el pedido y aceptado el mismo. |
 | POST-CONDICIONES | Realizar el pago del pedido en la caja. |
-| MOCKUP |  |
+| MOCKUP | ![Factura](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/factura.JPG) |
