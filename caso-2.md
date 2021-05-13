@@ -1,1 +1,11 @@
-sad
+| CAMPO | INFORMACION | 
+| --- | --- |
+| AUTOR |  |
+| DESCRIPCION | |
+| DATOS DE ENTRADA |  |
+| DATOS DE SALIDA |  |
+| ACTOR |  |
+| REQUERIMIENTOS BASE |  |
+| PRE-CONDICIONES |  |
+| POST-CONDICIONES |  |
+| MOCKUP |  |
