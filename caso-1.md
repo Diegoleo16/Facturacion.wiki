@@ -1,11 +1,11 @@
 | CAMPO | INFORMACION | 
 | --- | --- |
-| AUTOR |  |
-| DESCRIPCION | |
-| DATOS DE ENTRADA |  |
-| DATOS DE SALIDA |  |
-| ACTOR |  |
-| REQUERIMIENTOS BASE |  |
-| PRE-CONDICIONES |  |
-| POST-CONDICIONES |  |
+| AUTOR | Diego |
+| DESCRIPCION | El usuario podrá ver los nombres de los productos, características y sus precios ofrecidos por el restaurante/bar. |
+| DATOS DE ENTRADA | N/A |
+| DATOS DE SALIDA | Mostrar las categorías de los platos de comida del restaurante y las bebidas del restaurante/bar |
+| ACTOR | Usuario |
+| REQUERIMIENTOS BASE | Rf-01 Rf-03 |
+| PRE-CONDICIONES | Seleccionar si quiere ver los platos o bebidas del restaurante/bar. |
+| POST-CONDICIONES | Seleccionar que desea pedir. |
 | MOCKUP |  |
