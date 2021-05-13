@@ -1,6 +1,7 @@
 | CAMPO | INFORMACION | 
 | --- | --- |
 | AUTOR |  |
+| NOMBRE |  |
 | DESCRIPCION | |
 | DATOS DE ENTRADA |  |
 | DATOS DE SALIDA |  |
