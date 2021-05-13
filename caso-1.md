@@ -9,4 +9,5 @@
 | REQUERIMIENTOS BASE | Rf-01 Rf-03 |
 | PRE-CONDICIONES | Seleccionar si quiere ver los platos o bebidas del restaurante/bar. |
 | POST-CONDICIONES | Seleccionar que desea pedir. |
-| MOCKUP |  |
+| MOCKUP | https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/inicio.JPG
+https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/menu.JPG https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/bebidas.JPG |
