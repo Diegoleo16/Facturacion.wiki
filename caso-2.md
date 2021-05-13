@@ -9,4 +9,4 @@
 | REQUERIMIENTOS BASE | Rf-02 |
 | PRE-CONDICIONES | Seleccionar si quiere ver los platos o bebidas del restaurante/bar. |
 | POST-CONDICIONES | Realizar la factura del pedido. |
-| MOCKUP |  |
+| MOCKUP | ![Validacion](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/validacion.JPG) |
