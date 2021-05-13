@@ -1,6 +1,7 @@
 | CAMPO | INFORMACION | 
 | --- | --- |
 | AUTOR | Diego |
+| NOMBRE| Menú |
 | DESCRIPCION | El usuario podrá ver los nombres de los productos, características y sus precios ofrecidos por el restaurante/bar. |
 | DATOS DE ENTRADA | N/A |
 | DATOS DE SALIDA | Mostrar las categorías de los platos de comida del restaurante y las bebidas del restaurante/bar |
