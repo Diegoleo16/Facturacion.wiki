@@ -4,7 +4,7 @@ Welcome to the Facturacion wiki!
 | --- | --- |
 | JDK | 1.0 o superior |
 | BASE DE DATOS | sqlite |
-| SERVIDOR |  |
+| SERVIDOR | Apache Tomcat |
 | IDE | NetBeans 8.2 RC |
 
 Autor: Diego Leonardo Tiria Del Rio
