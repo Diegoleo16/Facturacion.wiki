@@ -1,1 +1,7 @@
-Aquí va la presentación que esta en desarrollo.
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva1.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva2.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva3.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva4.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva5.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva7.JPG)
+![](https://github.com/Diegoleo16/Facturacion/blob/main/wiki%20_imaganes/Diapositiva7.JPG)
